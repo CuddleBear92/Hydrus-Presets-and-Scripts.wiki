@@ -1,4 +1,4 @@
-Booru/Downloader Presets
+Downloader Presets
 
 **WARNING**: if a preset with the same name is already added to your client then it will be overwritten by the new preset.
 
