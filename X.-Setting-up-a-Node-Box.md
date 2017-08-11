@@ -1,7 +1,10 @@
-# Why set up a node box
+# Why set up a Node Box
 * If you want to access parts of the database, but your laptop does not have enough space
 * If you want to create a second backup for your collection in somewhere safe
 * If you want to share files with your friends without the need of file-sharing sites
+
+# How does it work
+By connecting the Node box to IPFS, an improved alternative to BitTorrent's peer-to-peer protocol, you can share or access files from everywhere, as long as your laptop has IPFS, and is connected to the Internet.
 
 # Instructions
 1. Download and install Linux on a used desktop, preferably a small one with a 1TB+ hard drive
