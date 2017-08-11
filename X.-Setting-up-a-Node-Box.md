@@ -8,10 +8,10 @@ By connecting the Node box to IPFS, an improved alternative to BitTorrent's peer
 you can share or access files from anywhere, as long as your laptop is connected to the Internet.
 
 # Instructions
-1. Download and install Linux on a used desktop, preferably a small one with a 1TB+ hard drive
+1. Buy used desktop, preferably one with a small form factor and a 1TB+ hard drive
 2. Download Linux and install it on the desktop ([Linux Mint](https://linuxmint.com/download.php) is the easiest to install)
-    * Remember the password, or else the installation will not work
-3. Boot the desktop, connect it to the internet, and click the Black box icon on the 
+    * Remember the password, or else you will not be able to install Hydrus
+3. Boot the desktop, connect it to the internet, and click the Black box on the taskbar
 4. Type out this script in the terminal (the dark window you see)
     * When you use this script, you will need to type out the password
 ```
