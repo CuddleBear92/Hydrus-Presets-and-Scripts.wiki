@@ -29,12 +29,12 @@ you can share or access files from anywhere, as long as your laptop is connected
 su; X() { curl $1$(curl $1 | grep -eo $2 | head -1) | tar xvz }; S="https://"
 X "${S}dist.ipfs.io" "go\-ipfs.*x\-amd64.*.gz"; go-ipfs/install.sh; ipfs init; \
 $'Description=IPFS daemon\nExecStart=/usr/bin/ipfs daemon\nRestart=on-failure
-WantedBy=default.target\n' > ~/.config/systemd/user/ipfs.service; \
+WantedBy=default.target\n' > ~/.config/systemd/user/ipfs.service; ipfs daemon; \
 X "${S}github.com/hydrusnetwork/hydrus/releases" "download.*Linux.*gz"
 H="/usr/local/bin/hydrus"; mv hydrus\ network ${H}; for i in client server; \
 do; $'[Desktop Entry]\nVersion=0.1\nType=Application\nTerminal=false
 Exec=${H}/${NAME}\nName=Hydrus ${NAME}\nIcon=${H}/hydrus.ico' \
-> $HOME/Desktop/Hydrus_${NAME}.desktop; done; exit
+> $HOME/Desktop/Hydrus_${NAME}.desktop; done; exit; /usr/local/bin/hydrus/client
 ```
 5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
 6. [Insert using Hydrus+IPFS here]
