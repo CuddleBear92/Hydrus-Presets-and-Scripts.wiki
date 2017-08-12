@@ -30,7 +30,7 @@ su; X() { curl $1$(curl $1 | grep -eo $2 | head -1) | tar xvz; }; S="https://"; 
 X "${S}dist.ipfs.io" "go\-ipfs.*x\-amd64.*.gz"; go-ipfs/install.sh; ipfs init; \
 $'Description=IPFS daemon\nExecStart=/usr/bin/ipfs daemon\nRestart=on-failure
 WantedBy=default.target\n' > ~/.config/systemd/user/ipfs.service; ipfs daemon; \
-X "${S}github.com/hydrusnetwork/hydrus/releases" "download.*Linux.*gz"
+X "${S}github.com/hydrusnetwork/hydrus/releases" "download.*Linux.*gz"; \
 H="/usr/local/bin/hydrus"; mv hydrus\ network ${H}; for i in client server; \
 do; $'[Desktop Entry]\nVersion=0.1\nType=Application\nTerminal=false
 Exec=${H}/${NAME}\nName=Hydrus ${NAME}\nIcon=${H}/hydrus.ico' \
