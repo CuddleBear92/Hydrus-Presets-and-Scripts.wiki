@@ -24,19 +24,23 @@ you can share or access files from anywhere, as long as your laptop is connected
 3. Click the Black box with `>_` on the left side of the taskbar (AKA Terminal)
 4. Type out this script in the terminal (the dark window you see)
     * When you use this script, you will need to type out the password
-    * First line is code golf, 2nd\~4th line are for IPFS, 5th\~9th is for Hydrus
 ```
 sudo -s
-C() { curl -L $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }
-C "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; U="/usr/local/bin"
-mv go-ipfs/ipfs ${U}/ipfs; D="~/.config/systemd/user"; mkdir -p ${D}
+
+C() { curl -L $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }; U="/usr/local/bin"
+
+C "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; mv go-ipfs/ipfs ${U}/ipfs
+D="~/.config/systemd/user"; mkdir -p ${D}
 echo -e "Description=IPFS daemon\nExecStart=${U}/ipfs daemon
 Restart=on-failure\nWantedBy=default.target\n" > ${D}/ipfs.service
-ipfs init; ipfs daemon &; C "github.com/hydrusnetwork/hydrus/releases/" \
-"download.*Linux.*gz"; H="${U}/hydrus"; mv hydrus\ network ${H}
+ipfs init; ipfs daemon &
+
+C "github.com/hydrusnetwork/hydrus/releases/" "download.*Linux.*gz"
+H="${U}/hydrus"; mv hydrus\ network ${H}
 for NAME in client server; do echo -e "[Desktop Entry]\nVersion=0.1
 Type=Application\nTerminal=false\nExec=${H}/${NAME}\nName=Hydrus ${NAME}
 Icon=${H}/static/hydrus.ico\n" > $HOME/Desktop/Hydrus_${NAME}.desktop; done
+
 exit
 ```
 5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
