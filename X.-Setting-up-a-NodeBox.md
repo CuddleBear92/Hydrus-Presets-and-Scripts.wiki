@@ -24,7 +24,7 @@ you can share or access files from anywhere, as long as your laptop is connected
 3. Click the Black box with `>_` on the left side of the taskbar (AKA Terminal)
 4. Type out this script in the terminal (the dark window you see)
     * When you use this script, you will need to type out the password
-    * First line is code golf, 2nd~4th line are for IPFS, 5th~9th is for Hydrus
+    * First line is code golf, 2nd\~4th line are for IPFS, 5th\~9th is for Hydrus
 ```
 su; X() { curl $1$(curl $1 | grep -eo $2 | head -1) | tar xvz }; S="https://"
 X "${S}dist.ipfs.io" "go\-ipfs.*x\-amd64.*.gz"; go-ipfs/install.sh; ipfs init; \
