@@ -7,8 +7,8 @@
 
 # Art gallery support
 deviantArt  
-FurAffinity
+FurAffinity  
 
 # Other website support
-YouTube
-Soundcloud
+YouTube  
+Soundcloud  
