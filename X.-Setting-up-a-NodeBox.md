@@ -36,5 +36,5 @@ do; $'[Desktop Entry]\nVersion=0.1\nType=Application\nTerminal=false
 Exec=${H}/${NAME}\nName=Hydrus ${NAME}\nIcon=${H}/hydrus.ico' \
 > $HOME/Desktop/Hydrus_${NAME}.desktop; done; exit
 ```
-5. Install [IPFS companion on Firefox (recommended)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome (not recommended)](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
+5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
 6. [Insert using Hydrus+IPFS here]
