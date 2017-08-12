@@ -36,7 +36,7 @@ ipfs init; ipfs daemon &; C "github.com/hydrusnetwork/hydrus/releases/" \
 "download.*Linux.*gz"; H="${U}/hydrus"; mv hydrus\ network ${H}
 for NAME in client server; do echo -e "[Desktop Entry]\nVersion=0.1
 Type=Application\nTerminal=false\nExec=${H}/${NAME}\nName=Hydrus ${NAME}
-Icon=${H}/hydrus.ico\n" > $HOME/Desktop/Hydrus_${NAME}.desktop; done
+Icon=${H}/static/hydrus.ico\n" > $HOME/Desktop/Hydrus_${NAME}.desktop; done
 exit
 ```
 5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
