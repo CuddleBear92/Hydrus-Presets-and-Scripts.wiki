@@ -27,15 +27,17 @@ you can share or access files from anywhere, as long as your laptop is connected
     * First line is code golf, 2nd\~4th line are for IPFS, 5th\~9th is for Hydrus
 ```
 sudo -s
-c() { curl $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }
-c "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; go-ipfs/install.sh; ipfs init
-$'Description=IPFS daemon\nExecStart=/usr/bin/ipfs daemon\nRestart=on-failure
-WantedBy=default.target\n' > ~/.config/systemd/user/ipfs.service; ipfs daemon
-c "github.com/hydrusnetwork/hydrus/releases/" "download.*Linux.*gz"
-H="/usr/local/bin/hydrus"; mv hydrus\ network ${H}; for i in client server
-do $'[Desktop Entry]\nVersion=0.1\nType=Application\nTerminal=false
-Exec=${H}/${NAME}\nName=Hydrus ${NAME}\nIcon=${H}/hydrus.ico' \
-> $HOME/Desktop/Hydrus_${NAME}.desktop; done; exit; /usr/local/bin/client
+C() { curl $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }
+C "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; U="/usr/local/bin"
+mv go-ipfs/ipfs ${U}/ipfs; D="~/.config/systemd/user"; mkdir -p ${D}
+echo $'Description=IPFS daemon; ExecStart=${U}/ipfs daemon
+Restart=on-failure\nWantedBy=default.target\n' \> ${D}/ipfs.service
+ipfs init; ipfs daemon &; C "github.com/hydrusnetwork/hydrus/releases/" \
+"download.*Linux.*gz"; H="${U}/hydrus"; mv hydrus\ network ${H}
+for i in client server; do echo $'[Desktop Entry]\nVersion=0.1
+Type=Application\nTerminal=false\nExec=${H}/${NAME}\nName=Hydrus ${NAME}
+Icon=${H}/hydrus.ico\n' > $HOME/Desktop/Hydrus_${NAME}.desktop; done
+exit; ${U}/client
 ```
 5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
 6. [Insert using Hydrus+IPFS here]
