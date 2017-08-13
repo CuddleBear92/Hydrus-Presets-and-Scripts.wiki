@@ -1,26 +1,29 @@
 # *Booru support
-| Sites        | Download Preset           | "Favorites"  | Pools/Collections        | IQDB           | MD5  |
-|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|
-| Gelbooru (nsfw)|YES|YES (user ID)|YES|-|-|
-| Danbooru (nsfw)|-|-|-|-|-|
-| Sankaku Complex (nsfw) |-|-|-|-|-|
-| Idol Complex (nsfw)|-|-|-|-|-|
-| booru.org|-|-|-|-|-|
-| e621.net (nsfw)|-|-|-|-|-|
-| e926.net (sfw)|-|-|-|-|-|
-| konachan.com (nsfw)|-|-|-|-|-|
-| konachan.net (sfw)|-|-|-|-|-|
-| safebooru.org (sfw)|-|-|-|-|-|
-| wallhaven.cc (sfw)|YES (not NSFW)|-|-|-|-|
-| atfbooru.ninja (nsfw - loli)|-|-|-|-|-|
-| lolibooru.moe (nsfw)|-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
-| col 2 is      |-|-|-|-|-|
+|Sites|Download Preset|"Favorites"|Pools/Collections|IQDB|MD5|NSFW?|
+|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-----:|
+| Gelbooru|YES|YES (user ID)|YES|-|-|YES|
+| Danbooru|-|-|-|-|-|YES|
+| Sankaku Complex|-|-|-|-|-|YES|
+| Idol Complex|-|-|-|-|-|YES|
+| booru.org|-|-|-|-|-|Yes & No|
+| e621.net|-|-|-|-|-|YES|
+| e926.net|-|-|-|-|-|NO|
+| konachan.com|-|-|-|-|-|YES|
+| konachan.net|-|-|-|-|-|NO|
+| safebooru.org|-|-|-|-|-|NO|
+| wallhaven.cc|YES (not NSFW)|-|-|-|-|Not Yet|
+| atfbooru.ninja (loli)|-|-|-|-|-|YES|
+| lolibooru.moe|-|-|-|-|-|YES|
+|rule34.xxx@booru|-|-|-|-|-|YES|
+|rule34@paheal|-|-|-|-|-|YES|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|
 
 # Art gallery support
 deviantArt  
