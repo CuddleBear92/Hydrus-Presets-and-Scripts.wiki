@@ -2,24 +2,24 @@
 |Sites|Download Preset|"Favorites"|Pools|IQDB|MD5|NSFW?|
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-----:|
 | Gelbooru|YES|YES (user ID)|YES|-|-|YES|
-| Danbooru|-|-|-|-|-|YES|
-| Sankaku Complex|-|-|-|-|-|YES|
-| Idol Complex|-|-|-|-|-|YES|
-| booru.org|-|-|-|-|-|Yes & No|
-| e621.net|-|-|-|-|-|YES|
-| e926.net|-|-|-|-|-|NO|
-| konachan.com|-|-|-|-|-|YES|
-| konachan.net|-|-|-|-|-|NO|
-| safebooru.org|-|-|-|-|-|NO|
+| Danbooru|YES|-|-|-|-|YES|
+| Sankaku Complex|YES|-|-|-|-|YES|
+| Idol Complex|YES|-|-|-|-|YES|
+| booru.org|YES|-|-|-|-|Yes & No|
+| e621.net|YES|-|-|-|-|YES|
+| e926.net|YES|-|-|-|-|NO|
+| konachan.com|YES|-|-|-|-|YES|
+| konachan.net|YES|-|-|-|-|NO|
+| safebooru.org|YES|-|-|-|-|NO|
 | wallhaven.cc|YES (not NSFW)|-|-|-|-|Not Yet|
-| atfbooru.ninja (loli)|-|-|-|-|-|YES|
-| lolibooru.moe|-|-|-|-|-|YES|
-|rule34.xxx@booru|-|-|-|-|-|YES|
-|rule34@paheal|-|-|-|-|-|YES|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
-|-|-|-|-|-|-|-|
+| atfbooru.ninja (loli)|YES|-|-|-|-|YES|
+| lolibooru.moe|YES|-|-|-|-|YES|
+|rule34.xxx@booru|YES|-|-|-|-|YES|
+|rule34@paheal|YES|-|-|-|-|YES|
+|TheBigImageBoard|YES|-|-|-|-|YES|
+|Überbooru|YES|-|-|-|-|YES|
+|xbooru|YES|-|-|-|-|YES|
+|yande.re|YES|-|-|-|-|YES|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
