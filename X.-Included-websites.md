@@ -1,5 +1,5 @@
 # *Booru support
-|Sites|Download Preset|"Favorites"|Pools/Collections|IQDB|MD5|NSFW?|
+|Sites|Download Preset|"Favorites"|Pools|IQDB|MD5|NSFW?|
 |:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-----:|
 | Gelbooru|YES|YES (user ID)|YES|-|-|YES|
 | Danbooru|-|-|-|-|-|YES|
