@@ -5,7 +5,7 @@
 |[Gelbooru](https://gelbooru.com/)|YES|Y(userID)|YES|YES|YES|YES|
 |[rule34.xxx@booru](https://rule34.xxx/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[safebooru.org](http://safebooru.org/)|YES|-|-|-|-|NO|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
+
 |Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
