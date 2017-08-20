@@ -9,7 +9,7 @@
 |Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[Danbooru-Safebooru](https://safebooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[Danbooru-Safebooru](https://safebooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |[e621](https://e621.net/)|YES|-|-|Broken|YES|YES|
 |[e926](https://e926.net/)|YES|-|-|-|-|NO|
 |[3dbooru (behoimi.org)](http://behoimi.org/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
