@@ -2,20 +2,23 @@
 |Gelbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Gelbooru](https://gelbooru.com/)|YES|Y(userID)|YES|YES|YES|YES|
+|[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
 
 |Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
+|Moebooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
+|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
+|[konachan.com](https://konachan.com/)|YES|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[konachan.net](http://konachan.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
+
 |Other Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
 |[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|YES|
-|[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
 |[e621](https://e621.net/)|YES|-|-|Broken|YES|YES|
 |[e926](https://e926.net/)|YES|-|-|-|-|NO|
-|[konachan.com](https://konachan.com/)|YES|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[konachan.net](http://konachan.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |[safebooru.org](http://safebooru.org/)|YES|-|-|-|-|NO|
 |[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|Not Yet|
 |[atfbooru.ninja (loli)](http://atfbooru.ninja/)|YES|-|-|-|-|YES|
