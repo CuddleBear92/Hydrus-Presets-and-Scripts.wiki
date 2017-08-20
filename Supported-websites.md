@@ -1,8 +1,14 @@
 # *Booru support
-|Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
+|Gelbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Gelbooru](https://gelbooru.com/)|YES|Y(userID)|YES|YES|YES|YES|
+
+|Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
+|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+
+|Other Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
+|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
 |[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|YES|
 |[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
