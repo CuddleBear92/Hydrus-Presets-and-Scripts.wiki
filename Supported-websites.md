@@ -1,6 +1,6 @@
 # *Booru support
-|Sites|Download Preset|"Favorites"|Pools|IQDB|MD5|NSFW?|
-|:-------------:|:-------------:|:-----:|:-------------:|:-------------:|:-----:|:-----:|
+|Sites|:arrow_down: Preset|"Favs"|Pools|IQDB|MD5|NSFW|
+|:---:|:---------:|:----:|:---:|:--:|:--:|:--:|
 |[Gelbooru](https://gelbooru.com/)|YES|YES (user ID)|YES|YES|YES|YES|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
