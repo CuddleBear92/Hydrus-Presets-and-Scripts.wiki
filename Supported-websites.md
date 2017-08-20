@@ -16,7 +16,7 @@
 
 |Moebooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[konachan.com](https://konachan.com/)|YES|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[konachan.com](https://konachan.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/konachan.com%20(NSFW).yaml)|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[konachan.net](http://konachan.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |[yande.re](https://yande.re/post)|YES|YES|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
