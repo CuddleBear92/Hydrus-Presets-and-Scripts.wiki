@@ -1,6 +1,6 @@
 # *Booru support
-|Sites|Down Preset|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:---------:|:----:|:---:|:--:|:--:|:--:|
+|Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
+|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[Gelbooru](https://gelbooru.com/)|YES|YES (user ID)|YES|YES|YES|YES|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
@@ -32,6 +32,13 @@
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
+
+Sites: Websites included or will be included in Hydrus
+Presets: Download presets
+"Favs": Favorites by user
+Pools:
+MD-5: Hash for finding the exact same image, bit by bit
+NSFW: Not safe for work content i.e. 18+ content
 
 # Art gallery support
 deviantArt  
