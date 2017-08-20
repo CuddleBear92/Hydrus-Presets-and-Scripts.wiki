@@ -1,59 +1,59 @@
 # *Booru support
 |Gelbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
-|[Gelbooru](https://gelbooru.com/)|YES|Y(userID)|YES|YES|YES|YES|
-|[rule34.xxx@booru](https://rule34.xxx/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[safebooru.org](http://safebooru.org/)|YES|-|-|-|-|NO|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/gelbooru.png)[Gelbooru](https://gelbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru.yaml)|[Y UserID](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20fav%20by%20userid.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20poolID.yaml)|YES|YES|YES|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/rule34.xxx.ico)[rule34.xxx@booru](https://rule34.xxx/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34.xxx%40booru.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[safebooru.org](http://safebooru.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/safebooru.org.yaml)|[Y UserID](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/safebooru.org%20fav%20by%20userid.yaml)|-|-|-|NO|
 
 |Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[Danbooru-Safebooru](https://safebooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
-|[e621](https://e621.net/)|YES|-|-|Broken|YES|YES|
-|[e926](https://e926.net/)|YES|-|-|-|-|NO|
-|[3dbooru (behoimi.org)](http://behoimi.org/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/danbooru.ico)[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/danbooru-safebooru.ico)[Danbooru-Safebooru](https://safebooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/e621.png)[e621](https://e621.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/e621.net%20(nsfw).yaml)|-|-|Broken|YES|YES|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/e926.png)[e926](https://e926.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/e926.net%20(sfw).yaml)|-|-|-|-|NO|
+|[3dbooru (behoimi.org)](http://behoimi.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/3dbooru%20(behoimi.org).yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
 |Moebooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[konachan.com](https://konachan.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/konachan.com%20(NSFW).yaml)|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[konachan.net](http://konachan.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
-|[yande.re](https://yande.re/post)|YES|YES|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/konachan.com.ico)[konachan.com](https://konachan.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/konachan.com%20(NSFW).yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/konachan.com%20fav%20by%20username%20(NSFW).yaml)|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/konachan.com.ico)[konachan.net](http://konachan.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/konachan.net%20(SFW).yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/konachan.net%20fav%20by%20username%20(SFW).yaml)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
+|![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/yande.re.ico)[yande.re](https://yande.re/post)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/yande.re.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/yande.re%20fav%20by%20user.yaml)|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
 |Booru-Rails Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[Derpibooru](http://derpibooru.org)|-|-|-|-|-|-|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/derpibooru.ico)[Derpibooru](http://derpibooru.org)|-|-|-|-|-|-|
 
 |Sankaku Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
-|[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|YES|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|YES|
 
 |Shimme Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[rule34@paheal](http://rule34.paheal.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/rule34.paheal.ico)[rule34@paheal](http://rule34.paheal.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[tentaclerape](http://tentaclerape.net)|-|-|-|-|-|-|
 
 |Other Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
-|:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|Not Yet|
-|[atfbooru.ninja (loli)](http://atfbooru.ninja/)|YES|-|-|-|-|YES|
-|[lolibooru.moe](https://lolibooru.moe/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[rule34hentai.net](http://rule34hentai.net/)|YES|-|-|-|-|YES|
-|[TheBigImageBoard](https://www.tbib.org/)|YES|-|-|-|-|YES|
-|[Überbooru](https://uberbooru.com/)|YES|-|-|-|-|YES|
-|[xbooru](http://xbooru.com/)|YES|-|-|-|-|YES|
-|[20%Cooler.net](http://twentypercentcooler.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[furry@booru](http://furry.booru.org/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[HypnoHub](http://hypnohub.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[Mishimmie](http://shimmie.katawa-shoujo.com/)|YES|-|-|-|-|YES|
-|[wh40kart.im](http://wh40kart.im/)|YES|-|-|-|-|?|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|[Not Yet](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)|
+|[atfbooru.ninja (loli)](http://atfbooru.ninja/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/atfbooru.ninja%20(nsfw%20-%20loli).yaml)|-|-|-|-|YES|
+|[lolibooru.moe](https://lolibooru.moe/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/lolibooru.moe.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[rule34hentai.net](http://rule34hentai.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34hentai.net.yaml)|-|-|-|-|YES|
+|[TheBigImageBoard](https://www.tbib.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/TBIB.yaml)|-|-|-|-|YES|
+|[Überbooru](https://uberbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/uberbooru.yaml)|-|-|-|-|YES|
+|[xbooru](http://xbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/xbooru.yaml)|-|-|-|-|YES|
+|[20%Cooler.net](http://twentypercentcooler.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/20%25Cooler.net.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[furry@booru](http://furry.booru.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/furry%40booru.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/hypnohub.ico)[HypnoHub](http://hypnohub.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/hypnohub.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[Mishimmie](http://shimmie.katawa-shoujo.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/shimmie.katawa-shoujo.com.yaml)|-|-|-|-|YES|
+|[wh40kart.im](http://wh40kart.im/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/wh40kart.im.yaml)|-|-|-|-|?|
 |[dollbooru](http://dollbooru.org/)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|-|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 
 Sites: Websites included or will be included in Hydrus  
-Presets: Download presets  
+Presets: Download presets (right click and save link to download preset) 
 "Favs": Favorites by user  
 Pools:  
 MD-5: Hash for finding the exact same image, bit by bit  
