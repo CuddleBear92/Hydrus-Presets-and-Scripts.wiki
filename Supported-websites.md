@@ -11,7 +11,7 @@
 |[konachan.com](https://konachan.com/)|YES|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[konachan.net](http://konachan.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |[safebooru.org](http://safebooru.org/)|YES|-|-|-|-|NO|
-|[wallhaven.cc](https://alpha.wallhaven.cc/)|YES (not NSFW)|-|-|-|-|Not Yet|
+|[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|Not Yet|
 |[atfbooru.ninja (loli)](http://atfbooru.ninja/)|YES|-|-|-|-|YES|
 |[lolibooru.moe](https://lolibooru.moe/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[rule34.xxx@booru](https://rule34.xxx/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
