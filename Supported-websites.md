@@ -52,12 +52,12 @@
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 
-Sites: Websites included or will be included in Hydrus  
-Presets: Download presets (right click and save link to download preset)
-"Favs": Favorites by user  
-Pools:  
-MD-5: Hash for finding the exact same image, bit by bit  
-NSFW: Not safe for work content i.e. 18+ content  
+* Sites: Websites included or will be included in Hydrus  
+* Presets: Download presets (right click and save link to download preset)
+* "Favs": Favorites by user  
+* Pools: Collections made by users on sites.
+* MD-5: Hash for finding the exact same image, bit by bit  
+* NSFW: Not safe for work content i.e. 18+ content  
 
 # Art gallery support
 deviantArt  
