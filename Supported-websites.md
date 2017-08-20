@@ -1,11 +1,11 @@
 # *Booru support
 |Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---:|:-----:|:----:|:---:|:--:|:--:|:--:|
-|[Gelbooru](https://gelbooru.com/)|YES|user ID|YES|YES|YES|YES|
+|[Gelbooru](https://gelbooru.com/)|YES|Y(userID)|YES|YES|YES|YES|
 |[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|Broken|-|YES|
 |[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|YES|
-|[booru.org](http://booru.org/top)|Broken (no tags)|-|-|-|-|Y/N|
+|[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
 |[e621](https://e621.net/)|YES|-|-|Broken|YES|YES|
 |[e926](https://e926.net/)|YES|-|-|-|-|NO|
 |[konachan.com](https://konachan.com/)|YES|-|-|YES|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
