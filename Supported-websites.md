@@ -27,7 +27,7 @@
 |[HypnoHub](http://hypnohub.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[The Mishimmie](http://shimmie.katawa-shoujo.com/)|YES|-|-|-|-|YES|
 |[wh40kart.im](http://wh40kart.im/)|YES|-|-|-|-|?|
-|-|-|-|-|-|-|-|
+|[dollbooru](http://dollbooru.org/)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|-|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
