@@ -2,6 +2,7 @@
 |Gelbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[booru.org](http://booru.org/top)|N(noTags)|-|-|-|-|Y/N|
+|[The /co/llection](http://the-collection.booru.org/)|-|-|-|-|-|-|
 |[furry@booru](http://furry.booru.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/furry%40booru.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/gelbooru.png)[Gelbooru](https://gelbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru.yaml)|[Y UserID](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20fav%20by%20userid.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20poolID.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20gelbooru.png)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/md5%20-%20gelbooru.png)|YES|
 |[Redpill](http://redpill.booru.org/)|-|-|-|-|-|NO!|
