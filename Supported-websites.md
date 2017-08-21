@@ -38,6 +38,7 @@
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[dollbooru](http://dollbooru.org/)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|-|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/rule34.paheal.ico)[rule34@paheal](http://rule34.paheal.net/)|YES|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[rule34hentai.net](http://rule34hentai.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34hentai.net.yaml)|-|-|-|-|YES|
 |[Mishimmie](http://shimmie.katawa-shoujo.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/shimmie.katawa-shoujo.com.yaml)|-|-|-|-|YES|
 |[tentaclerape](http://tentaclerape.net)|-|-|-|-|-|-|
 |[wh40kart.im](http://wh40kart.im/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/wh40kart.im.yaml)|-|-|-|-|?|
@@ -50,7 +51,6 @@
 |Other Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|[Not Yet](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)|
-|[rule34hentai.net](http://rule34hentai.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34hentai.net.yaml)|-|-|-|-|YES|
 |[20%Cooler.net](http://twentypercentcooler.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/20%25Cooler.net.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|
