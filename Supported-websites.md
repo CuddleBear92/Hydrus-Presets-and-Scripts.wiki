@@ -9,6 +9,7 @@
 
 |Danbooru Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
+|[atfbooru.ninja (loli)](http://atfbooru.ninja/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/atfbooru.ninja%20(nsfw%20-%20loli).yaml)|-|-|-|-|YES|
 |![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/danbooru.ico)[Danbooru](https://danbooru.donmai.us/)|Broken|-|-|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20danbooru.png)|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/danbooru-safebooru.ico)[Danbooru-Safebooru](https://safebooru.donmai.us/)|Broken|-|-|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20danbooru.png)|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/e621.png)[e621](https://e621.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/e621.net%20(nsfw).yaml)|-|-|Broken|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/md5%20-%20e621.png)|YES|
@@ -38,7 +39,6 @@
 |Other Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
 |[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|[Not Yet](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)|
-|[atfbooru.ninja (loli)](http://atfbooru.ninja/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/atfbooru.ninja%20(nsfw%20-%20loli).yaml)|-|-|-|-|YES|
 |[lolibooru.moe](https://lolibooru.moe/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/lolibooru.moe.yaml)|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[rule34hentai.net](http://rule34hentai.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34hentai.net.yaml)|-|-|-|-|YES|
 |[Überbooru](https://uberbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/uberbooru.yaml)|-|-|-|-|YES|
