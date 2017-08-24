@@ -73,6 +73,9 @@
 # Art gallery support
 deviantArt  
 FurAffinity  
+Pixiv  
+HentaiFoundry  
+Tumblr
 
 # Other website support
 YouTube  
