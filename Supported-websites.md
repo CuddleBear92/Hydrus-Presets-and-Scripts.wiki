@@ -6,7 +6,7 @@
 |![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/rule34.xxx.ico)[rule34.xxx@booru](https://rule34.xxx/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34.xxx%40booru.yaml)|-|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[safebooru.org](http://safebooru.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/safebooru.org.yaml)|[Y UserID](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/safebooru.org%20fav%20by%20userid.yaml)|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|-|NO|
 |[TheBigImageBoard](https://www.tbib.org/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/TBIB.yaml)|-|-|-|-|YES|
-|[xbooru](http://xbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/xbooru.yaml)|-|-|-|-|YES|
+|[xbooru](http://xbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/xbooru.yaml)|-|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|-|YES|
 
 |Booru.org  0.1.11 Sites|Presets|"Favs"|Pools|IQDB|MD-5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|
