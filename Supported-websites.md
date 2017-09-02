@@ -53,7 +53,7 @@
 |MyImouto Sites|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/hypnohub.ico)[HypnoHub](http://hypnohub.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/hypnohub.yaml)|-|[Yes](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Downloader%20Presets/NSFW/hypnohub%20pool%20by%20id%20(NSFW).yaml)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
-|[lolibooru.moe](https://lolibooru.moe/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/lolibooru.moe.yaml)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+|[lolibooru.moe](https://lolibooru.moe/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/lolibooru.moe.yaml)|-|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
 |Other Sites|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
