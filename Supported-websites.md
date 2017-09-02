@@ -61,7 +61,6 @@
 
 |Others|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
-|[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|-|[Not Yet](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)|
 |-|-|-|-|-|-|-|-|
 
 
@@ -74,6 +73,7 @@
 * NSFW: Not safe for work content i.e. 18+ content  
 
 # Art gallery support
+[wallhaven.cc](https://alpha.wallhaven.cc/) [Downloader Preset](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)
 deviantArt  
 FurAffinity  
 Pixiv  
