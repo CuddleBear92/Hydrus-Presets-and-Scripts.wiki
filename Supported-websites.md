@@ -32,10 +32,6 @@
 |![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/konachan.com.ico)[konachan.net](http://konachan.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/konachan.net%20(SFW).yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/konachan.net%20fav%20by%20username%20(SFW).yaml)|[Yes](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Downloader%20Presets/SFW/konachan.net%20pool%20by%20ID%20(SFW).yaml)|-|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20konachan.png)|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|NO|
 |![](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/docs/favicon/yande.re.ico)[yande.re](https://yande.re/post)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/yande.re.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/yande.re%20fav%20by%20user.yaml)|[Yes](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Downloader%20Presets/NSFW/yande.re%20pool%20by%20id.yaml)|-|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20yande.re.png)|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
-|Booru-Rails|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
-|:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
-|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/derpibooru.ico)[Derpibooru](http://derpibooru.org)|-|-|-|-|-|-|-|
-
 |Sankaku|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|-|Broken|-|YES|
@@ -55,10 +51,17 @@
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/hypnohub.ico)[HypnoHub](http://hypnohub.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/hypnohub.yaml)|-|[Yes](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Downloader%20Presets/NSFW/hypnohub%20pool%20by%20id%20(NSFW).yaml)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[lolibooru.moe](https://lolibooru.moe/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/lolibooru.moe.yaml)|-|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 
+|Booru-Rails|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/derpibooru.ico)[Derpibooru](http://derpibooru.org)|-|-|-|-|-|-|-|
+
+|Ouroboros|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
+|:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
+|[20%Cooler.net](http://twentypercentcooler.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/20%25Cooler.net.yaml)|-|[#14](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/14)|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
+
 |Others|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
 |[wallhaven.cc](https://alpha.wallhaven.cc/)|Y(non-NSFW)|-|-|-|-|-|[Not Yet](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)|
-|[20%Cooler.net](http://twentypercentcooler.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/20%25Cooler.net.yaml)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |-|-|-|-|-|-|-|-|
 
 
