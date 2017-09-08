@@ -15,6 +15,8 @@
 |[/d/eviants Despository](http://deviants-despository.booru.org/)|-|-|-|-|-|-|-|
 |[Redpill](http://redpill.booru.org/)|-|-|-|-|-|-|NO!|
 |[/tg/booru](http://grognard.booru.org/)|-|-|-|-|-|-|-|
+|[/v/idyart](http://vidyart.booru.org/)|-|-|-|-|-|-|-|
+|[/v/idyart2](http://vidyart.booru.org/)|-|-|-|-|-|-|-|
 
 |Danbooru|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
