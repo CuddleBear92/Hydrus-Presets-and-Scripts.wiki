@@ -28,13 +28,10 @@ you can share or access files from anywhere, as long as your laptop is connected
 sudo -s
 
 C() { curl -L $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }; U="/usr/local/bin"
-
 C "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; mv go-ipfs/ipfs ${U}/ipfs
-crontab -l > mycron; echo "@reboot ${U}/ipfs daemon &" >> mycron
-crontab mycron; rm mycron; ipfs init; ipfs daemon &
-
-C "github.com/hydrusnetwork/hydrus/releases/" "download.*Linux.*gz"
-H="${U}/hydrus"; mv hydrus\ network ${H}
+cat <(crontab -l) <(echo "@reboot ${U}/ipfs daemon &") | crontab -
+ipfs daemon --init &; C "github.com/hydrusnetwork/hydrus/releases/" \
+"download.*Linux.*gz"; H="${U}/hydrus"; mv hydrus\ network ${H}
 for NAME in client server; do echo -e "[Desktop Entry]\nVersion=0.1
 Type=Application\nTerminal=false\nExec=${H}/${NAME}\nName=Hydrus ${NAME}
 Icon=${H}/static/hydrus.ico\n" > $HOME/Desktop/Hydrus_${NAME}.desktop; done
