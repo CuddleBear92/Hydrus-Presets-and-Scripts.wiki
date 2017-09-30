@@ -51,6 +51,7 @@
 |[Mishimmie](http://shimmie.katawa-shoujo.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/shimmie.katawa-shoujo.com.yaml)|-|-|-|-|-|YES|
 |[tentaclerape](http://tentaclerape.net)|-|-|-|-|-|-|-|
 |[wh40kart.im](http://wh40kart.im/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/SFW/wh40kart.im.yaml)|-|-|-|-|-|?|
+|[4chanHouse](http://shimmie.4chanhouse.org)|-|-|-|-|-|-|-|
 
 |MyImouto|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
@@ -91,7 +92,9 @@ Tumblr
 [ArtStation](https://www.artstation.com/)  
 https://nozomi.la/  
 https://hitomi.la/  
-http://www.kawaiihentai.com/  
+[KawaiiHentai](http://www.kawaiihentai.com/)  
+[TheDoujin](http://thedoujin.com/)  
+[Zerochan](https://www.zerochan.net/)  
 
 # Other website support
 YouTube  
