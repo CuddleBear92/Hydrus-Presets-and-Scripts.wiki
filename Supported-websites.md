@@ -67,6 +67,7 @@
 
 |Others|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
+|[Megabooru](https://www.megabooru.com/)|-|-|-|-|-|-|-|
 |-|-|-|-|-|-|-|-|
 
 
@@ -84,7 +85,13 @@ deviantArt
 FurAffinity  
 Pixiv  
 HentaiFoundry  
-Tumblr
+Tumblr  
+  
+[Inkbunny](https://inkbunny.net/)  
+[ArtStation](https://www.artstation.com/)
+https://nozomi.la/  
+https://hitomi.la/
+http://www.kawaiihentai.com/
 
 # Other website support
 YouTube  
