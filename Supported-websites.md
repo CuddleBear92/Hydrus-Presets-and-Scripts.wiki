@@ -88,10 +88,10 @@ HentaiFoundry
 Tumblr  
   
 [Inkbunny](https://inkbunny.net/)  
-[ArtStation](https://www.artstation.com/)
+[ArtStation](https://www.artstation.com/)  
 https://nozomi.la/  
-https://hitomi.la/
-http://www.kawaiihentai.com/
+https://hitomi.la/  
+http://www.kawaiihentai.com/  
 
 # Other website support
 YouTube  
