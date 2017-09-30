@@ -30,10 +30,8 @@ sudo -s
 C() { curl -L $1$(curl $1 | grep -oe $2 | head -1) | tar xvz; }; U="/usr/local/bin"
 
 C "dist.ipfs.io/" "go\-ipfs.*x\-amd64.*.gz"; mv go-ipfs/ipfs ${U}/ipfs
-D="~/.config/systemd/user"; mkdir -p ${D}
-echo -e "Description=IPFS daemon\nExecStart=${U}/ipfs daemon
-Restart=on-failure\nWantedBy=default.target\n" > ${D}/ipfs.service
-ipfs init; ipfs daemon &
+crontab -l > mycron; echo "@reboot ${U}/ipfs daemon &" >> mycron
+crontab mycron; rm mycron; ipfs init; ipfs daemon &
 
 C "github.com/hydrusnetwork/hydrus/releases/" "download.*Linux.*gz"
 H="${U}/hydrus"; mv hydrus\ network ${H}
