@@ -45,6 +45,7 @@
 |Shimme|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
 |[dollbooru](http://dollbooru.org/)|-|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|-|
+|[Giantessbooru](http://giantessbooru.com/)|-|-|-|-|-|-|-|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/rule34.paheal.ico)[rule34@paheal](http://rule34.paheal.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Downloader%20Presets/NSFW/rule34%40paheal.yaml)|-|-|-|-|[#12](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/issues/12)|YES|
 |[rule34hentai.net](http://rule34hentai.net/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/rule34hentai.net.yaml)|-|-|-|-|-|YES|
 |[Mishimmie](http://shimmie.katawa-shoujo.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/shimmie.katawa-shoujo.com.yaml)|-|-|-|-|-|YES|
