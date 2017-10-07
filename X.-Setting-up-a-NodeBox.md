@@ -39,5 +39,6 @@ Icon=${H}/static/hydrus.ico\n" > $HOME/Desktop/Hydrus_${NAME}.desktop; done
 exit
 ```
 5. Install [IPFS companion on Firefox (best)](https://addons.mozilla.org/ja/firefox/addon/ipfs-gateway-redirect/) or [IPFS station on Chrome](https://chrome.google.com/webstore/detail/ipfs-station/kckhgoigikkadogfdiojcblegfhdnjei)
-6. Go to services->manage services->remote->ipfs daemons and add in your information. Hydrus uses the API port, default 5001, so use credentials of '127.0.0.1:5001'. (Check if it's working using 'test credentials')
-7. [pin all images by default in IPFS?]
+6. Go to services->manage services->remote->ipfs daemons
+7. use credentials of '127.0.0.1:5001' since IPFS default API port is 5001 (Check if it's working using 'test credentials')
+8. [pin all images by default in IPFS?]
