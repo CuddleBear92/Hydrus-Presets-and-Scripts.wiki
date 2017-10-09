@@ -39,8 +39,8 @@
 
 |Sankaku|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
-|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Sankaku Complex](https://chan.sankakucomplex.com/)|Broken|-|-|-|Broken|-|YES|
-|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Idol Complex](https://idol.sankakucomplex.com/)|Broken|-|-|-|-|-|YES|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Sankaku Complex](https://chan.sankakucomplex.com/)|[YES](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/Downloader%20Presets/NSFW/sankaku%20chan%20(NSFW).yaml)|-|-|-|[YES](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/Scripts%20-%20Tags/iqdb%20-%20sankaku%20channel.png)|-|YES|
+|![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/sankaku.png)[Idol Complex](https://idol.sankakucomplex.com/)|[YES](https://raw.githubusercontent.com/CuddleBear92/Hydrus-Presets-and-Scripts/master/Downloader%20Presets/NSFW/idol%20complex%20(NSFW).yaml)|-|-|-|-|-|YES|
 
 |Shimme|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
