@@ -1,4 +1,6 @@
 # *Booru support
+
+### WARNING! THIS IS PROB OUTDATED AND NOT UPDATED OFTEN ENOUGH! CHECK COMMITS!
 |Gelbooru 0.2|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
 |![](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/docs/favicon/gelbooru.png)[Gelbooru](https://gelbooru.com/)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru.yaml)|[Y UserID](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20fav%20by%20userid.yaml)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Downloader%20Presets/NSFW/gelbooru%20poolID.yaml)|-|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/iqdb%20-%20gelbooru.png)|[YES](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/raw/master/Scripts%20-%20Tags/md5%20-%20gelbooru.png)|YES|
