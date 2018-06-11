@@ -20,6 +20,8 @@
 |[/tg/booru](http://grognard.booru.org/)|-|-|-|-|-|-|-|
 |[/v/idyart](http://vidyart.booru.org/)|-|-|-|-|-|-|-|
 |[/v/idyart2](http://vidyart.booru.org/)|-|-|-|-|-|-|-|
+|[/fur/booru](http://fur.booru.org/)|-|-|-|-|-|-|-|
+|[/vp/booru](http://vp.booru.org/)|-|-|-|-|-|-|-|
 
 |Danbooru|Presets|Favs|Pools|PFind|IQDB|MD5|NSFW|
 |:---|:-----:|:----:|:---:|:--:|:--:|:--:|:--:|
