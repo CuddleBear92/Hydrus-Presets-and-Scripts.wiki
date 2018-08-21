@@ -2,4 +2,5 @@
 
 
 ## Regexes:
+Useful for testing: [Regex101](https://regex101.com/)
 Remove any space between words, even new lines: `(^\W*|\W*$)`
