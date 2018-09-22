@@ -7,3 +7,5 @@
 4. Select the gallery
 5. Type in Queries
 6. Select singular Query from top table for analysis
+7. Controlling data flow
+8. Sorting through FILES
