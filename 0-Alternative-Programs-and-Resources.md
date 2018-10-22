@@ -59,7 +59,7 @@ Allowing for easy management or your updates while bringing metadata/tags to the
 This is synced with the GameList bellow!
 
 ## Sites
-### [F95 Zone](https://f95zone.com/pages/latest/)
+### [F95 Zone](https://f95zone.com/pages/latest/) - [Latest Alpha Page](https://f95zone.com/latest_alpha/)
 For most of the latest releases coming from either Patreon or elsewhere on the web.
 The Latest page updates with the latest updates as they come out.
 
