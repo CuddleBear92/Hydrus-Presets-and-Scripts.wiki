@@ -9,7 +9,7 @@
 | Erofus | 2D and 3D rendered comics | [X] Waiting for a wizard |
 | Litosh | 2D and 3D comics and videos |[X] Waiting for a wizard |
 | Vipergirls | 3D pictures | [X] Waiting for a wizard |
-| nsfwer | 3D pictures and videos |[X] Waiting for a wizard | | GUG for subs, it's a reddit aggregate |
+| nsfwer | 3D pictures and videos |[X] Waiting for a wizard | GUG for subs, it's a reddit aggregate |  |
 | Glamdolls | 3D pictures | [X] Waiting for a wizard |
 | Asiacookie | Asian focused 3D pictures | [X] Waiting for a wizard |
 | Asian-sirens | Asian focused 3D pictures | [X] Waiting for a wizard |
