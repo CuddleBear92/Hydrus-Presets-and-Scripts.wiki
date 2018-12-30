@@ -3,7 +3,7 @@
 | Pornhub | 3D and 2D pictures and images | [X] Waiting for a wizard | Drag and drop album, GUG |
 | Pornpics  | Paid 3D pictures | [X] Waiting for a wizard | Drag and drop album |
 | Multiporn | Steven Universe pictures |[X] Waiting for a wizard |
-| Thehentaiworld | 2D pictures | - [X] Waiting for a wizard |
+| Thehentaiworld | 2D pictures | [X] Waiting for a wizard |
 | Whentai | 2D pictures | [X] Waiting for a wizard |  | | Paid content, need an oil prince
 | Porncomix.one | 2D and 3D rendered comics | [X] Waiting for a wizard |
 | Erofus | 2D and 3D rendered comics | [X] Waiting for a wizard |
