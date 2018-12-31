@@ -89,20 +89,20 @@
 
 |Website|Content|GUG|NSFW|
 |:---:|:-----:|:----:|:--:|
-|[wallhaven](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)  | 3D and 2D wallpapers | Yes | SFW and NSFW
-|[deviantArt](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-deviant-art-artist-lookup-2018.09.20.png) | 3D and 2D art | Yes | SFW and NSFW
-|FurAffinity
-|[Pixiv](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-pixiv-artist-lookup-2018.11.29.png) | 2D art | Yes | SFW and NSFW
-|HentaiFoundry  
-|Tumblr
-|[Inkbunny](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-inkbunny.net-tag-and-artist-search-(v3)-2018.09.29.png) | Furry focused 2D art | Yes | SFW and NSFW
 |[ArtStation](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-artstation-artist-lookup-2018.09.20.png) | 2D and 3D professional art and portfolios | Yes | SFW and NSFW
-|https://nozomi.la/  
-|https://hitomi.la/  
+|[deviantArt](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-deviant-art-artist-lookup-2018.09.20.png) | 3D and 2D art | Yes | SFW and NSFW
+|[Inkbunny](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-inkbunny.net-tag-and-artist-search-(v3)-2018.09.29.png) | Furry focused 2D art | Yes | SFW and NSFW
 |[KawaiiHentai](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/kawaiihentai%20tag%20search.png)  | 2D | Yes | NSFW
-|[TheDoujin](http://thedoujin.com/)  | Doujinshi | Yes | NSFW
-|[Zerochan](https://www.zerochan.net/)  
+|[Pixiv](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-pixiv-artist-lookup-2018.11.29.png) | 2D art | Yes | SFW and NSFW
 |[Qses](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/qses.com_gallery_download.png) | Asian focused 3D pictures | Yes | NSFW
+|[TheDoujin](http://thedoujin.com/)  | Doujinshi | Yes | NSFW
+|[wallhaven](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)  | 3D and 2D wallpapers | Yes | SFW and NSFW
+|[Zerochan](https://www.zerochan.net/)  
+|FurAffinity
+|HentaiFoundry  
+|https://hitomi.la/  
+|https://nozomi.la/  
+|Tumblr
 
 # Other website support
 YouTube  
