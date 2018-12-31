@@ -16,4 +16,9 @@
 | Pornpics  | Paid 3D pictures | [X] Waiting for a wizard | Drag and drop album |
 | Thehentaiworld | 2D pictures | [X] Waiting for a wizard |
 | Vipergirls | 3D pictures | [X] Waiting for a wizard |
-| Whentai | 2D pictures | [X] Waiting for a wizard |  | | Paid content, need an oil prince
+
+
+# Discarded websites
+
+- WHentai
+-- Paid content. POST request, unable to parse with the current iteration.
