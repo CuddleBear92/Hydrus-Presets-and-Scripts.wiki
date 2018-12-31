@@ -86,20 +86,23 @@
 * NSFW: Not safe for work content i.e. 18+ content  
 
 # Art gallery support
-[wallhaven.cc](https://alpha.wallhaven.cc/) [Downloader Preset](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)  
-deviantArt  
-FurAffinity  
-Pixiv  
-HentaiFoundry  
-Tumblr  
-  
-[Inkbunny](https://inkbunny.net/)  
-[ArtStation](https://www.artstation.com/)  
-https://nozomi.la/  
-https://hitomi.la/  
-[KawaiiHentai](http://www.kawaiihentai.com/)  
-[TheDoujin](http://thedoujin.com/)  
-[Zerochan](https://www.zerochan.net/)  
+
+|Website|Content|GUG|NSFW|
+|:---:|:-----:|:----:|:--:|
+|[wallhaven](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/tree/master/Downloader%20Presets/Sketchy)  | 3D and 2D wallpapers | Yes | SFW and NSFW
+|[deviantArt](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-deviant-art-artist-lookup-2018.09.20.png) | 3D and 2D art | Yes | SFW and NSFW
+|FurAffinity
+|[Pixiv](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-pixiv-artist-lookup-2018.11.29.png) | 2D art | Yes | SFW and NSFW
+|HentaiFoundry  
+|Tumblr
+|[Inkbunny](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-inkbunny.net-tag-and-artist-search-(v3)-2018.09.29.png) | Furry focused 2D art | Yes | SFW and NSFW
+|[ArtStation](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/easy-import-artstation-artist-lookup-2018.09.20.png) | 2D and 3D professional art and portfolios | Yes | SFW and NSFW
+|https://nozomi.la/  
+|https://hitomi.la/  
+|[KawaiiHentai](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/kawaiihentai%20tag%20search.png)  | 2D | Yes | NSFW
+|[TheDoujin](http://thedoujin.com/)  | Doujinshi | Yes | NSFW
+|[Zerochan](https://www.zerochan.net/)  
+|[Qses](https://github.com/CuddleBear92/Hydrus-Presets-and-Scripts/blob/master/Download%20System/All-in-Ones/Single-Sites/qses.com_gallery_download.png) | Asian focused 3D pictures | Yes | NSFW
 
 # Other website support
 YouTube  
