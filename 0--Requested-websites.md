@@ -15,7 +15,7 @@
 | Pornhub | 3D and 2D pictures and images | [X] Waiting for a wizard | Drag and drop album, GUG |
 | Pornpics  | Paid 3D pictures | [X] Waiting for a wizard | Drag and drop album |
 | Thehentaiworld | 2D pictures | [X] Waiting for a wizard |
-| Twitter | 2D and 3D pictures | [X] Waiting for a wizard | Video download | Requires fixing the current parser
+| Twitter | 2D and 3D pictures | [X] Waiting for a wizard | Video (GIF, WEBM) download | Requires fixing the current parser
 | Vipergirls | 3D pictures | [X] Waiting for a wizard |
 
 
