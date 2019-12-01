@@ -8,6 +8,9 @@ Web Browsing:
 
 https://github.com/floogulinc/hydrus-web
 
+https://github.com/mserajnik/hyve
+https://hub.docker.com/r/mserajnik/hyve/
+
 Android Apps:
 
 https://github.com/git4unrealnondev/Hydrus-App
