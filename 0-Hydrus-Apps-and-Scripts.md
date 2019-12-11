@@ -21,6 +21,8 @@ IQDB Lookup:
 
 https://github.com/rachmadaniHaryono/iqdb_tagger
 
+https://github.com/nostrenz/hatate-iqdb-tagger
+
 Web Browser Plugin:
 
 https://gitgud.io/prkc/hydrus-companion
