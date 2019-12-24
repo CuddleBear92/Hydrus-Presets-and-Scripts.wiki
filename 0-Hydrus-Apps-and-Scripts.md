@@ -34,3 +34,7 @@ https://github.com/git4unrealnondev/Hydrus-Updater
 Deeplearning Danbooru Machine Learning Tagger:
 
 https://gitgud.io/koto/hydrus-dd/
+
+SadPanda Archive Download Script:
+
+https://github.com/mserajnik/hex
