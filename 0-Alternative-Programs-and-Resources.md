@@ -39,6 +39,9 @@ Hentai Manga/Doujinshi Manager mostly centered around SadPanda.
 The new X version does support plugins now so more sites could be supported. 
 But has no way to export metadata or issues to formats more openly supported, locked down hard for the most part.
 
+### [LANraragi](https://github.com/Difegue/LANraragi)
+Hentai Manga/Doujinshi Manager mostly centered around SadPanda.
+
 ## Sites
 ### [World Wide Torrents](https://worldwidetorrents.me/torrents-search.php?c50=1&c132=1&search=)
 This is my go to site for common comics like DC Comics, Marvel and other such SFW releases.
